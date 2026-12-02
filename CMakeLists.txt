@@ -23,6 +23,7 @@ add_library(matmul_cpu
     src/cpu/matmul_dispatch.cpp
     src/cpu/blocked_ikj.cpp
     src/cpu/transposed_b.cpp
+    src/runtime/executor.cpp
 )
 
 target_include_directories(matmul_cpu
@@ -72,6 +73,11 @@ target_compile_options(cpu_benchmark
         -Wextra
         -Wpedantic
 )
+
+add_executable(executor_benchmark benchmarks/executor_benchmark.cpp)
+target_link_libraries(executor_benchmark PRIVATE matmul_cpu)
+target_include_directories(executor_benchmark PRIVATE tests)
+target_compile_options(executor_benchmark PRIVATE -Wall -Wextra -Wpedantic)
 
 if(MINI_GPU_BUILD_FAST_MATH_EXPERIMENT)
     if(NOT CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
@@ -129,6 +135,11 @@ target_link_libraries(matmul_dispatch_test PRIVATE matmul_cpu)
 target_include_directories(matmul_dispatch_test PRIVATE src/cpu)
 target_compile_options(matmul_dispatch_test PRIVATE -Wall -Wextra -Wpedantic)
 add_test(NAME matmul_dispatch COMMAND matmul_dispatch_test)
+
+add_executable(executor_test tests/executor_test.cpp)
+target_link_libraries(executor_test PRIVATE matmul_cpu)
+target_compile_options(executor_test PRIVATE -Wall -Wextra -Wpedantic)
+add_test(NAME synchronous_executor COMMAND executor_test)
 
 add_executable(blocked_numerics_test tests/blocked_numerics_test.cpp)
 target_link_libraries(blocked_numerics_test PRIVATE matmul_cpu)
