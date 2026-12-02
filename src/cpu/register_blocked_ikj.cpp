@@ -24,6 +24,8 @@ template <std::size_t Rows, std::size_t Columns>
 
     // Each lane represents a different output. There is one accumulation
     // chain per output, in K order, and no reduction between lanes.
+    // Matching strict ikj's arithmetic relies on separate FP32 multiply/add
+    // without reassociation and the same rounding and denormal settings.
     for (std::size_t k = 0; k < depth; ++k) {
         __m128 b[Columns / 4];
 #pragma GCC unroll 4
@@ -61,8 +63,8 @@ void tiled(
         const auto i_end = ii + std::min(BM, M - ii);
         for (std::size_t jj = 0; jj < N;) {
             const auto j_end = jj + std::min(BN, N - jj);
-            // Spill-free tiles keep C in registers for this K panel.
-            // Storing between panels preserves the original increasing K order.
+            // Start each panel from the preceding partial sum so each output
+            // follows one increasing-K accumulation chain across panel boundaries.
             for (std::size_t kk = 0; kk < K;) {
                 const auto k_end = kk + std::min(BK, K - kk);
                 for (std::size_t i = ii; i < i_end;) {
@@ -75,6 +77,8 @@ void tiled(
                                 N, K, k_end - kk
                             );
                         } else {
+                            // Bound partial tiles to valid elements and continue
+                            // the same increasing-K chain as in a full tile.
                             for (std::size_t row = i; row < i + rows; ++row) {
                                 for (std::size_t k = kk; k < k_end; ++k) {
                                     const float a = A[row * K + k];

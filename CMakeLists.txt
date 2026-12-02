@@ -20,6 +20,7 @@ add_library(matmul_cpu
     src/cpu/reference.cpp
     src/cpu/ijk.cpp
     src/cpu/ikj.cpp
+    src/cpu/matmul_dispatch.cpp
     src/cpu/blocked_ikj.cpp
     src/cpu/transposed_b.cpp
 )
@@ -35,6 +36,10 @@ target_compile_options(matmul_cpu
         -Wextra
         -Wpedantic
 )
+
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+    target_compile_options(matmul_cpu PRIVATE -fno-fast-math -ffp-contract=off)
+endif()
 
 add_executable(correctness_test
     tests/correctness_test.cpp
@@ -119,6 +124,12 @@ add_test(
     COMMAND correctness_test
 )
 
+add_executable(matmul_dispatch_test tests/matmul_dispatch_test.cpp)
+target_link_libraries(matmul_dispatch_test PRIVATE matmul_cpu)
+target_include_directories(matmul_dispatch_test PRIVATE src/cpu)
+target_compile_options(matmul_dispatch_test PRIVATE -Wall -Wextra -Wpedantic)
+add_test(NAME matmul_dispatch COMMAND matmul_dispatch_test)
+
 add_executable(blocked_numerics_test tests/blocked_numerics_test.cpp)
 target_link_libraries(blocked_numerics_test PRIVATE matmul_cpu)
 target_compile_options(blocked_numerics_test PRIVATE -Wall -Wextra -Wpedantic)
@@ -128,16 +139,52 @@ option(MINI_GPU_BUILD_REGISTER_EXPERIMENT "Build the register blocking compariso
 
 option(MINI_GPU_BUILD_MICROTILE_SEARCH "Build the strict SSE microtile search" OFF)
 
-if(MINI_GPU_BUILD_REGISTER_EXPERIMENT OR MINI_GPU_BUILD_MICROTILE_SEARCH)
+option(MINI_GPU_BUILD_DISPATCH_SSE "Build the strict SSE candidate for Matmul dispatch" OFF)
+
+set(matmul_profile_flags
+    "${CMAKE_CXX_FLAGS}|${CMAKE_CXX_COMPILER_TARGET}|shared=${BUILD_SHARED_LIBS}|ipo=${CMAKE_INTERPROCEDURAL_OPTIMIZATION}|sse=${MINI_GPU_BUILD_DISPATCH_SSE}"
+)
+set(matmul_configs ${CMAKE_CONFIGURATION_TYPES} ${CMAKE_BUILD_TYPE})
+list(REMOVE_DUPLICATES matmul_configs)
+foreach(config IN LISTS matmul_configs)
+    string(TOUPPER "${config}" config_upper)
+    string(APPEND matmul_profile_flags "|${config}:${CMAKE_CXX_FLAGS_${config_upper}}")
+endforeach()
+string(SHA256 matmul_flags_id "${matmul_profile_flags}")
+target_compile_definitions(matmul_cpu PRIVATE
+    MINI_GPU_MATMUL_PLATFORM="${CMAKE_SYSTEM_NAME}-${CMAKE_SYSTEM_PROCESSOR}"
+    MINI_GPU_MATMUL_BUILD="${CMAKE_CXX_COMPILER_ID}-${CMAKE_CXX_COMPILER_VERSION}-$<CONFIG>-${matmul_flags_id}"
+)
+
+if(MINI_GPU_BUILD_REGISTER_EXPERIMENT OR MINI_GPU_BUILD_MICROTILE_SEARCH
+   OR MINI_GPU_BUILD_DISPATCH_SSE)
     # SSE is baseline on x86-64, including systems without AVX or FMA.
     if(NOT CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|AMD64|amd64)$"
        OR NOT CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
-        message(FATAL_ERROR "The register experiment requires x86-64 and GCC/Clang")
+        message(FATAL_ERROR "Strict SSE builds require x86-64 and GCC/Clang")
     endif()
 
     add_library(matmul_register_strict STATIC src/cpu/register_blocked_ikj.cpp)
     target_include_directories(matmul_register_strict PRIVATE include)
-    target_compile_options(matmul_register_strict PRIVATE -Wall -Wextra -Wpedantic)
+    target_compile_options(matmul_register_strict PRIVATE
+        -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off
+    )
+endif()
+
+if(MINI_GPU_BUILD_DISPATCH_SSE)
+    if(BUILD_SHARED_LIBS)
+        set_target_properties(matmul_register_strict PROPERTIES POSITION_INDEPENDENT_CODE ON)
+    endif()
+    target_link_libraries(matmul_cpu PRIVATE matmul_register_strict)
+    target_compile_definitions(matmul_cpu PRIVATE MINI_GPU_DISPATCH_HAS_SSE)
+    target_compile_definitions(matmul_dispatch_test PRIVATE MINI_GPU_EXPECT_DISPATCH_SSE)
+
+    add_executable(dispatch_benchmark benchmarks/dispatch_benchmark.cpp)
+    target_link_libraries(dispatch_benchmark PRIVATE matmul_cpu)
+    target_include_directories(dispatch_benchmark PRIVATE src/cpu tests)
+    target_compile_options(dispatch_benchmark PRIVATE
+        -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off
+    )
 endif()
 
 if(MINI_GPU_BUILD_REGISTER_EXPERIMENT)

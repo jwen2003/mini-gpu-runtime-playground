@@ -4,5 +4,7 @@ __pycache__/
 !experiments/blocked_ikj/*/*.csv
 !experiments/blocked_ikj/*/register_fastmath/*.csv
 !experiments/blocked_ikj/*/microtile_search/*.csv
+!experiments/dispatch_v03a/ryzen7730u/*.csv
+!experiments/dispatch_v03a/ryzen7730u/holdout/*.csv
 *:Zone.Identifier
 build-*/
