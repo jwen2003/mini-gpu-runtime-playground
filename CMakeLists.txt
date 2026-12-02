@@ -79,6 +79,10 @@ target_link_libraries(executor_benchmark PRIVATE matmul_cpu)
 target_include_directories(executor_benchmark PRIVATE tests)
 target_compile_options(executor_benchmark PRIVATE -Wall -Wextra -Wpedantic)
 
+add_executable(systolic_sync_cpu_benchmark benchmarks/systolic_sync_cpu_benchmark.cpp)
+target_link_libraries(systolic_sync_cpu_benchmark PRIVATE matmul_cpu)
+target_compile_options(systolic_sync_cpu_benchmark PRIVATE -Wall -Wextra -Wpedantic)
+
 if(MINI_GPU_BUILD_FAST_MATH_EXPERIMENT)
     if(NOT CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
         message(FATAL_ERROR

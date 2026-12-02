@@ -1,0 +1,2 @@
+PASS controlled packed vs unpacked: unpacked=115 packed=57 cycles
+Packed vs unpacked performance report: <RTL_SANDBOX>/reports/v2_packed_performance/comparison.csv

@@ -1,0 +1,3 @@
+mode,idle_cycles,ready_check_complete,ready_request,last_c_response,ack_complete,to_c,to_ack
+UNPACKED,8,86,94,127,130,33,36
+PACKED,8,160,168,201,204,33,36

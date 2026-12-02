@@ -1,0 +1,13 @@
+{
+  "mini_gpu_head": "fe9e89368c481ed953c610d2957a4b476d6b3ed5",
+  "systolic_head": "d33b93e8c7dea75500fabc9bc19d38d58228d62b",
+  "systolic_branch": "milestone/v2-memory-scheduling",
+  "systolic_harness_status": "M sim/comparison/packed_vs_unpacked_benchmark.cpp",
+  "systolic_harness_sha256_before_patch": "b6c21e73d4e41dd7f02f72079d3596b1ffaa92a0ac8215a4f53015be1c92fab4",
+  "patch_origin": "Reconstructed from the requested READY experiment; supplied patch unavailable",
+  "patch_sha256": "891f10791306f3b8dec5d9ddd7085f59e134f295b5189b677b03bc111675b6ee",
+  "verilator": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1)",
+  "array_mhz_assumption": 400,
+  "same_binary_for_both_runs": true,
+  "prerequisite_patch_sha256": "102197b6b524b7fe4c6d24188701505ab1053fcb1400831f6e7f6a199d0f4db2"
+}

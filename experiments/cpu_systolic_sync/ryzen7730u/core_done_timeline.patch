@@ -1,0 +1,58 @@
+diff --git a/reports/v2_packed_performance/timeline.csv b/reports/v2_packed_performance/timeline.csv
+index 1eff6c7..950b62c 100644
+--- a/reports/v2_packed_performance/timeline.csv
++++ b/reports/v2_packed_performance/timeline.csv
+@@ -3,13 +3,13 @@ UNPACKED,first_request,4
+ UNPACKED,writes_complete,84
+ UNPACKED,ready_check_complete,86
+ UNPACKED,device_start,88
+-UNPACKED,device_done,108
++UNPACKED,core_done,108
+ UNPACKED,last_c_response,119
+ UNPACKED,ack_complete,122
+ PACKED,first_request,128
+ PACKED,writes_complete,150
+ PACKED,ready_check_complete,152
+ PACKED,device_start,154
+-PACKED,device_done,174
++PACKED,core_done,174
+ PACKED,last_c_response,185
+ PACKED,ack_complete,188
+diff --git a/sim/comparison/packed_vs_unpacked_benchmark.cpp b/sim/comparison/packed_vs_unpacked_benchmark.cpp
+index 7cc3ee1..155bebd 100644
+--- a/sim/comparison/packed_vs_unpacked_benchmark.cpp
++++ b/sim/comparison/packed_vs_unpacked_benchmark.cpp
+@@ -108,10 +108,10 @@ Result run_mode(AxiBurstBfm& bfm, Vsystolic_axi_burst_top& dut,
+     Result result;
+     result.mode = packed ? "PACKED" : "UNPACKED";
+     std::uint64_t accepted_start = 0;
+-    std::uint64_t visible_done = 0;
++    std::uint64_t core_done_cycle = 0;
+     bfm.set_cycle_observer([&](std::uint64_t cycle) {
+         if (dut.rootp->systolic_axi_burst_top__DOT__core_start) accepted_start = cycle;
+-        if (dut.rootp->systolic_axi_burst_top__DOT__core_done) visible_done = cycle;
++        if (dut.rootp->systolic_axi_burst_top__DOT__core_done) core_done_cycle = cycle;
+     });
+
+     // End-to-end starts before the first input AW and stops after the last C
+@@ -194,16 +194,16 @@ Result run_mode(AxiBurstBfm& bfm, Vsystolic_axi_burst_top& dut,
+     if (bfm.axi_read(STATUS) != 0) throw std::runtime_error("ACK did not restore LOAD state");
+
+     result.start_edge = accepted_start;
+-    result.done_edge = visible_done;
+-    if (!accepted_start || !visible_done || visible_done <= accepted_start) {
++    result.done_edge = core_done_cycle;
++    if (!accepted_start || !core_done_cycle || core_done_cycle <= accepted_start) {
+         throw std::runtime_error("missing START/DONE event");
+     }
+-    result.compute_cycles = visible_done - accepted_start;
++    result.compute_cycles = core_done_cycle - accepted_start;
+     timeline << result.mode << ",first_request," << first_request << '\n'
+              << result.mode << ",writes_complete," << first_request + result.write_total << '\n'
+              << result.mode << ",ready_check_complete," << first_request + result.load_with_ready << '\n'
+              << result.mode << ",device_start," << accepted_start << '\n'
+-             << result.mode << ",device_done," << visible_done << '\n'
++             << result.mode << ",core_done," << core_done_cycle << '\n'
+              << result.mode << ",last_c_response," << first_request + result.end_to_end << '\n'
+              << result.mode << ",ack_complete," << first_request + result.repeat_task << '\n';
+     bfm.set_cycle_observer({});

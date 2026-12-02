@@ -1,0 +1,54 @@
+--- a/sim/comparison/packed_vs_unpacked_benchmark.cpp
++++ b/sim/comparison/packed_vs_unpacked_benchmark.cpp
+@@ -103,7 +103,8 @@
+ Result run_mode(AxiBurstBfm& bfm, Vsystolic_axi_burst_top& dut,
+                 bool packed, const std::vector<std::uint32_t>& a,
+                 const std::vector<std::uint32_t>& b,
+-                std::ofstream& events, std::ofstream& timeline) {
++                std::ofstream& events, std::ofstream& timeline,
++                std::ofstream& ready, unsigned idle_cycles) {
+     bfm.reset();
+     Result result;
+     result.mode = packed ? "PACKED" : "UNPACKED";
+@@ -165,7 +166,13 @@
+     phase = bfm.cycles();
+     if (bfm.axi_read(STATUS) != 4) throw std::runtime_error("inputs not ready");
+     result.ready_check = bfm.cycles() - phase;
+-    result.load_with_ready = bfm.cycles() - first_request;
++    const auto ready_check_complete = bfm.cycles();
++    result.load_with_ready = ready_check_complete - first_request;
++    for (unsigned idle = 0; idle < idle_cycles; ++idle) {
++        (void)bfm.step();
++    }
++    // The READY-resident service interval begins after the injected wait.
++    const auto ready_request = bfm.cycles();
+
+     phase = bfm.cycles();
+     bfm.axi_write(COMMAND, 1, 1);
+@@ -206,6 +213,11 @@
+              << result.mode << ",core_done," << core_done_cycle << '\n'
+              << result.mode << ",last_c_response," << first_request + result.end_to_end << '\n'
+              << result.mode << ",ack_complete," << first_request + result.repeat_task << '\n';
++    const auto last_c_response = first_request + result.end_to_end;
++    const auto ack_complete = first_request + result.repeat_task;
++    ready << result.mode << ',' << idle_cycles << ',' << ready_check_complete << ','
++          << ready_request << ',' << last_c_response << ',' << ack_complete << ','
++          << last_c_response - ready_request << ',' << ack_complete - ready_request << '\n';
+     bfm.set_cycle_observer({});
+     return result;
+ }
+@@ -226,8 +238,12 @@
+         std::ofstream timeline("timeline.csv");
+         events << "mode,matrix,transaction,address,beats,AxLEN,aw_cycle,first_w_cycle,last_w_cycle,b_cycle,wlast_cycle,wstrb,response\n";
+         timeline << "mode,event,cycle\n";
+-        const auto unpacked = run_mode(bfm, dut, false, a, b, events, timeline);
+-        const auto packed = run_mode(bfm, dut, true, a, b, events, timeline);
++        const unsigned idle_cycles = context.commandArgsPlusMatch("ready_idle_8")[0] ? 8 : 0;
++        std::ofstream ready("ready_latency.csv");
++        if (!ready) throw std::runtime_error("cannot write ready_latency.csv");
++        ready << "mode,idle_cycles,ready_check_complete,ready_request,last_c_response,ack_complete,to_c,to_ack\n";
++        const auto unpacked = run_mode(bfm, dut, false, a, b, events, timeline, ready, idle_cycles);
++        const auto packed = run_mode(bfm, dut, true, a, b, events, timeline, ready, idle_cycles);
+         if (unpacked.compute_cycles != packed.compute_cycles) {
+             throw std::runtime_error("compute windows differ");
+         }

@@ -9,3 +9,4 @@ __pycache__/
 *:Zone.Identifier
 build-*/
 !experiments/executor_v03b/ryzen7730u/*.csv
+!experiments/cpu_systolic_sync/ryzen7730u/**/*.csv

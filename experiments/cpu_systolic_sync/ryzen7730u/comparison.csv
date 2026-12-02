@@ -1,0 +1,11 @@
+mode,stage,model_cycles,rtl_cycles,model_ns,rtl_ns,estimate_basis,rtl_source
+PACKED,load_with_ready,24,24,60.0,60.0,analytical transport,fresh RTL simulation
+PACKED,core_run,19,19,47.5,47.5,core schedule,fresh RTL simulation
+PACKED,host_c_ready,57,57,142.5,142.5,load model + RTL-calibrated phases,fresh RTL simulation
+PACKED,ack_only,,3,,7.5,RTL calibration only,fresh RTL simulation
+PACKED,repeat_task,60,60,150.0,150.0,load model + RTL-calibrated phases,fresh RTL simulation
+UNPACKED,load_with_ready,82,82,205.0,205.0,analytical transport,fresh RTL simulation
+UNPACKED,core_run,19,19,47.5,47.5,core schedule,fresh RTL simulation
+UNPACKED,host_c_ready,115,115,287.5,287.5,load model + RTL-calibrated phases,fresh RTL simulation
+UNPACKED,ack_only,,3,,7.5,RTL calibration only,fresh RTL simulation
+UNPACKED,repeat_task,118,118,295.0,295.0,load model + RTL-calibrated phases,fresh RTL simulation

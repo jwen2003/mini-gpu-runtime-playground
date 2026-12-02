@@ -1,0 +1,15 @@
+mode,event,cycle
+UNPACKED,first_request,4
+UNPACKED,writes_complete,84
+UNPACKED,ready_check_complete,86
+UNPACKED,device_start,96
+UNPACKED,core_done,116
+UNPACKED,last_c_response,127
+UNPACKED,ack_complete,130
+PACKED,first_request,136
+PACKED,writes_complete,158
+PACKED,ready_check_complete,160
+PACKED,device_start,170
+PACKED,core_done,190
+PACKED,last_c_response,201
+PACKED,ack_complete,204
