@@ -11,3 +11,5 @@ build-*/
 !experiments/executor_v03b/ryzen7730u/*.csv
 !experiments/cpu_systolic_sync/ryzen7730u/**/*.csv
 !experiments/systolic_host_overlap/**/*.csv
+!experiments/systolic_dma_runtime/**/*.csv
+!experiments/systolic_dma_threaded/**/*.csv

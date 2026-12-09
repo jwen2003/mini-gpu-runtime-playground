@@ -1,0 +1,8 @@
+Results: <ISOLATED>/build/v2_dma_rtl/run.LZJcDi8G
+PASS scenario 0: 128 C words; overlap=31; tail0=194 ACK0=196 START1=200 B0=200 B1=315 done=317 stall=0
+PASS scenario 1: 128 C words; overlap=31; tail0=200 ACK0=202 START1=206 B0=268 B1=373 done=375 stall=6
+PASS scenario 2: SLVERR latched, outstanding channels drained
+- tb/wrapper/integration/tb_systolic_axi_dma_top.sv:335: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 8us; walltime 0.003 s; speed 2.330 ms/s
+- Verilator: cpu 0.004 s on 1 threads; alloced 121 MB

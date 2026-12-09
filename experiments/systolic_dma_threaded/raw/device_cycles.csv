@@ -1,0 +1,5 @@
+mode,accepted,busy_after_submit,first_c_b,both_c_b,final_device_ack_b,batch_done,wait_success
+submit_wait,0,1,200,315,312,317,317
+sync,0,1,200,315,312,317,317
+busy_retry,0,1,200,315,312,317,317
+sync_timeout,0,1,200,315,312,317,317

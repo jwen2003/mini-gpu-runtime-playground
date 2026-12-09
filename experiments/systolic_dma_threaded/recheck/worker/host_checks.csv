@@ -1,0 +1,9 @@
+event,result
+submit_A,accepted
+submit_B_while_A_running,Busy
+wait_A_with_gate,Timeout
+A_done_before_wait,yes
+submit_B_before_wait_A,Busy
+wait_A,published
+submit_B_after_wait_A,accepted
+wait_B,published

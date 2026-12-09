@@ -6,7 +6,7 @@
 
 namespace mini_gpu {
 
-// A non-owning pointer and capacity in float elements for Buffer or external
+// A non-owning pointer and capacity in elements of T for Buffer or external
 // storage. The caller keeps the underlying range alive while it is borrowed.
 template <typename T>
 using BufferView = MatmulBuffer<T>;

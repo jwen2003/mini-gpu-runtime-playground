@@ -1,0 +1,111 @@
+--- a/tb/wrapper/integration/tb_systolic_axi_dma_top.sv
++++ b/tb/wrapper/integration/tb_systolic_axi_dma_top.sv
+@@ -1,5 +1,13 @@
+ `timescale 1ns/1ps
+
++`ifdef RUNTIME_COMPARISON
++module tb_systolic_axi_dma_top (
++    input logic clk, rst_n, submit_valid, host_wait_success,
++    input logic [31:0] a_base, b_base, c_base,
++    input logic [7:0] host_a [0:127], host_b [0:127],
++    output logic submit_ready, busy, done, error,
++    output logic [31:0] result_memory [0:127]
++);
++`else
+ module tb_systolic_axi_dma_top;
+-    localparam logic [31:0] A = 32'h00000ff4, B = 32'h00001400, C = 32'h00001ff0;
+     logic clk=0, rst_n=0;
+@@ -8,6 +16,8 @@
+     logic submit_ready;
+     logic [31:0] a_base, b_base, c_base;
+     logic busy, done, error;
++`endif
++    localparam logic [31:0] A = 32'h00000ff4, B = 32'h00001400, C = 32'h00001ff0;
+     logic [31:0] mem_araddr;
+     logic [7:0] mem_arlen;
+     logic [2:0] mem_arsize;
+@@ -40,7 +50,9 @@
+     int stall_tail=0, overlap=0;
+     logic [31:0] read_addr=0, write_addr=0, lite_write_address=0;
+     logic error_response=0;
++`ifndef RUNTIME_COMPARISON
+     logic [31:0] result_memory [0:127];
++`endif
+     int events, words;
+
+     // Host memory is prepacked by linear row-major element index. The
+@@ -56,7 +68,11 @@
+         side = address >= B ? 1 : 0;
+         relative_addr = int'(address - (side==1 ? B : A));
+         for (int lane=0; lane<4; lane++)
++`ifdef RUNTIME_COMPARISON
++            value[8*lane+:8] = side==1 ? host_b[relative_addr+lane] : host_a[relative_addr+lane];
++`else
+             value[8*lane+:8] = 8'(matrix_value(relative_addr/64, side, relative_addr%64+lane));
++`endif
+         return value;
+     endfunction
+     function automatic logic [31:0] expected(input int index);
+@@ -115,7 +131,12 @@
+             stall_tail<=0; overlap<=0;
+         end else begin
+             cycle<=cycle+1;
+-            if (submit_valid && submit_ready) log_event("SUBMIT_ACCEPTED");
++            if (submit_valid && submit_ready) begin
++`ifdef RUNTIME_COMPARISON
++                log_event("BASES_PRESENT");
++`endif
++                log_event("SUBMIT_ACCEPTED");
++            end
+             if (dut.in_awvalid && dut.in_awready) log_event("DEVICE_INPUT_AW");
+             if (dut.c_arvalid && dut.c_arready) log_event("DEVICE_C_AR");
+             if (dut.lite_arvalid && dut.lite_arready) log_event("DEVICE_STATUS_AR");
+@@ -148,7 +169,9 @@
+                 if (mem_wlast!=(write_left==1) || write_addr!=C+4*write_words || write_words>=128)
+                     $fatal(1,"illegal memory W sequence");
+                 if (mem_wstrb==4'hf) begin
++`ifndef RUNTIME_COMPARISON
+                     if (mem_wdata!==expected(write_words)) $fatal(1,"wrong C word %0d",write_words);
++`endif
+                     result_memory[(write_addr-C)>>2]<=mem_wdata;
+                     $fdisplay(words,"%0d,%0d,%0d,0x%08x,0x%08x,0x%08x",
+                               scenario,cycle,write_words,write_addr,mem_wdata,expected(write_words));
+@@ -225,6 +248,32 @@
+         end
+     end
+
++`ifdef RUNTIME_COMPARISON
++    // Same BFM, clocked by the C++ executor instead of the SV stimulus.
++    always @(negedge clk) if (rst_n) begin
++        if (cycle==1 && busy) log_event("SUBMIT_BUSY");
++        if (done) log_event("BATCH_DONE");
++    end
++    always @(posedge host_wait_success) begin
++        if (!done || busy || error || b0==0 || b1==0 || ack1_b==0 || write_words!=128)
++            $fatal(1,"runtime published C before successful DMA completion");
++        if (!(first_tail<ack0 && ack0<ack0_b && ack0_b<start1 &&
++              last_tail<ack1 && ack1<ack1_b && ack1_b<cycle))
++            $fatal(1,"runtime Device events out of order");
++        log_event("WAIT_SUCCESS");
++    end
++    initial begin
++        events=$fopen("events.csv","w");
++        words=$fopen("c_words.csv","w");
++        if (events==0 || words==0) $fatal(1,"cannot open CSV traces");
++        $fdisplay(events,"scenario,cycle,event");
++        $fdisplay(words,"scenario,cycle,index,address,actual,expected");
++    end
++    final begin
++        $fclose(events);
++        $fclose(words);
++    end
++`else
+     task automatic run_case(input int which_case);
+         @(negedge clk);
+         scenario=which_case; rst_n=0; submit_valid=0;
+@@ -289,4 +338,5 @@
+         #100000;
+         $fatal(1,"global timeout");
+     end
++`endif
+ endmodule

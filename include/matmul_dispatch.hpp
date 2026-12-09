@@ -18,7 +18,7 @@ struct MatmulDesc {
     NumericalPolicy numerical_policy = NumericalPolicy::Strict;
 };
 
-// Borrowed contiguous FP32 storage. The caller supplies the capacity in floats.
+// Borrowed contiguous storage. Capacity counts elements of T.
 template <typename T>
 struct MatmulBuffer {
     T* data = nullptr;

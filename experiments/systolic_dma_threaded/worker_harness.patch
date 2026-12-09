@@ -1,0 +1,72 @@
+--- a/tb/wrapper/integration/tb_systolic_axi_dma_top.sv
++++ b/tb/wrapper/integration/tb_systolic_axi_dma_top.sv
+@@ -2,10 +2,11 @@
+
+ `ifdef RUNTIME_COMPARISON
+ module tb_systolic_axi_dma_top (
+-    input logic clk, rst_n, submit_valid, host_wait_success,
++    input logic clk, rst_n, submit_valid, host_wait_success, host_trace_enabled,
+     input logic [31:0] a_base, b_base, c_base,
+     input logic [7:0] host_a [0:127], host_b [0:127],
+     output logic submit_ready, busy, done, error,
++    output logic [31:0] host_cycle, host_first_c, host_both_c,
+     output logic [31:0] result_memory [0:127]
+ );
+ `else
+@@ -118,7 +119,10 @@
+     assert property (@(posedge clk) disable iff (!rst_n) !(done && error));
+
+     task automatic log_event(input string name);
+-        $fdisplay(events,"%0d,%0d,%s",scenario,cycle,name);
++`ifdef RUNTIME_COMPARISON
++        if (host_trace_enabled)
++`endif
++            $fdisplay(events,"%0d,%0d,%s",scenario,cycle,name);
+     endtask
+
+     always @(posedge clk) begin
+@@ -173,8 +177,11 @@
+                     if (mem_wdata!==expected(write_words)) $fatal(1,"wrong C word %0d",write_words);
+ `endif
+                     result_memory[(write_addr-C)>>2]<=mem_wdata;
+-                    $fdisplay(words,"%0d,%0d,%0d,0x%08x,0x%08x,0x%08x",
+-                              scenario,cycle,write_words,write_addr,mem_wdata,expected(write_words));
++`ifdef RUNTIME_COMPARISON
++                    if (host_trace_enabled)
++`endif
++                        $fdisplay(words,"%0d,%0d,%0d,0x%08x,0x%08x,0x%08x",
++                                  scenario,cycle,write_words,write_addr,mem_wdata,expected(write_words));
+                     if (write_words==63) log_event("BANK0_LAST_MEM_W");
+                     if (write_words==127) log_event("BANK1_LAST_MEM_W");
+                 end else if (!(error && mem_wstrb==0)) $fatal(1,"unexpected memory WSTRB");
+@@ -249,6 +256,10 @@
+     end
+
+ `ifdef RUNTIME_COMPARISON
++    assign host_cycle = 32'(cycle);
++    assign host_first_c = 32'(b0);
++    assign host_both_c = 32'(b1);
++
+     // Same BFM, clocked by the C++ executor instead of the SV stimulus.
+     always @(negedge clk) if (rst_n) begin
+         if (cycle==1 && busy) log_event("SUBMIT_BUSY");
+@@ -262,7 +273,7 @@
+             $fatal(1,"runtime Device events out of order");
+         log_event("WAIT_SUCCESS");
+     end
+-    initial begin
++    initial if (host_trace_enabled) begin
+         events=$fopen("events.csv","w");
+         words=$fopen("c_words.csv","w");
+         if (events==0 || words==0) $fatal(1,"cannot open CSV traces");
+@@ -270,8 +281,8 @@
+         $fdisplay(words,"scenario,cycle,index,address,actual,expected");
+     end
+     final begin
+-        $fclose(events);
+-        $fclose(words);
++        if (events!=0) $fclose(events);
++        if (words!=0) $fclose(words);
+     end
+ `else
+     task automatic run_case(input int which_case);

@@ -1,0 +1,5 @@
+level,rounds,target_ns,pilot_work_median_ns,pilot_device_median_ns,host_cpu,worker_cpu,warmups,pairs
+zero,0,0,20,464081,4,6,12,30
+short,279,116020,115850,464081,4,6,12,30
+near,1059,464081,440687,464081,4,6,12,30
+long,3281,1392243,1382657,464081,4,6,12,30
