@@ -100,6 +100,12 @@ The j-inner loops combine contiguous accesses with independent arithmetic. The m
 2. Does the 1024³ kij translation-event difference persist with controlled pages, alignment, frequency and virtualization? How much of the cycle gap can it explain?
 3. Which store, fill or stall events explain the rectangular results if initial residency is controlled?
 
+## Measurement audit
+
+The [independent audit](audit/audit_report.md) checked all 4,656 original samples and kept 192 isolated timing observations separate. The two 1024³ experiments ran in different processes with different interleaved competitors. Within each stage, times and throughput agree. Unexplained drift limits cross-stage comparisons.
+
+The [event semantics audit](audit/pmu_event_semantics.md) documents the mapping and 54 simultaneous decompositions with zero integer residual. Changing loop order reduced selected data-side L2 request counts by about 73.5% in B and 60.0% in C. Neither reduction yielded a stable latency advantage. Host filtering, speculation, replay and the prefetch share remain unresolved. The mapping is platform-specific. The [historical snapshot](audit/report_before.txt) preserves the superseded interpretation for provenance only.
+
 ## Reproduction
 
 Run `bash experiments/loop_order/scripts/run.sh /tmp/loop-order-new` from the repository root with a new destination. The [protocol](methodology.md) also describes offline regeneration and both Release test configurations.

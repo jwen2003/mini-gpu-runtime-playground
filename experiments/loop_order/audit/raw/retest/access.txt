@@ -1,0 +1,144 @@
+case 1 1024 1 ro
+Events disabled
+Events enabled
+Events disabled
+9630317;;cycles:u;2267635;100.00;;
+42205856;;instructions:u;2267635;100.00;;
+16894778;;L1-dcache-loads:u;2267635;100.00;;
+254;;L1-dcache-load-misses:u;2267635;100.00;;
+case 1 8388608 1 ro
+Events disabled
+Events enabled
+Events disabled
+16085344;;cycles:u;3764436;100.00;;
+41943782;;instructions:u;3764436;100.00;;
+16780895;;L1-dcache-loads:u;3764436;100.00;;
+1048943;;L1-dcache-load-misses:u;3764436;100.00;;
+case 1 256 256 ro
+Events disabled
+Events enabled
+Events disabled
+119408825;;cycles:u;28143209;100.00;;
+84935392;;instructions:u;28143209;100.00;;
+16912622;;L1-dcache-loads:u;28143209;100.00;;
+18252190;;L1-dcache-load-misses:u;28143209;100.00;;
+case 1 256 256 rw
+Events disabled
+Events enabled
+Events disabled
+285534948;;cycles:u;67090911;100.00;;
+118620950;;instructions:u;67090911;100.00;;
+33882527;;L1-dcache-loads:u;67090911;100.00;;
+37819546;;L1-dcache-load-misses:u;67090911;100.00;;
+case 1 256 257 ro
+Events disabled
+Events enabled
+Events disabled
+18892131;;cycles:u;4566389;100.00;;
+84935366;;instructions:u;4566389;100.00;;
+17053672;;L1-dcache-loads:u;4566389;100.00;;
+1452;;L1-dcache-load-misses:u;4566389;100.00;;
+case 1 256 257 rw
+Events disabled
+Events enabled
+Events disabled
+23009185;;cycles:u;5882487;100.00;;
+118620872;;instructions:u;5882487;100.00;;
+33847856;;L1-dcache-loads:u;5882487;100.00;;
+2489;;L1-dcache-load-misses:u;5882487;100.00;;
+case 2 1024 1 ro
+Events disabled
+Events enabled
+Events disabled
+9375959;;cycles:u;2192001;100.00;;
+42205892;;instructions:u;2192001;100.00;;
+16888991;;L1-dcache-loads:u;2192001;100.00;;
+178;;L1-dcache-load-misses:u;2192001;100.00;;
+case 2 8388608 1 ro
+Events disabled
+Events enabled
+Events disabled
+15790356;;cycles:u;3728798;100.00;;
+41943746;;instructions:u;3728798;100.00;;
+16781701;;L1-dcache-loads:u;3728798;100.00;;
+1048958;;L1-dcache-load-misses:u;3728798;100.00;;
+case 2 256 256 ro
+Events disabled
+Events enabled
+Events disabled
+119165997;;cycles:u;28204125;100.00;;
+84935398;;instructions:u;28204125;100.00;;
+16913059;;L1-dcache-loads:u;28204125;100.00;;
+18243066;;L1-dcache-load-misses:u;28204125;100.00;;
+case 2 256 256 rw
+Events disabled
+Events enabled
+Events disabled
+304548783;;cycles:u;72046205;100.00;;
+118620948;;instructions:u;72046205;100.00;;
+33806449;;L1-dcache-loads:u;72046205;100.00;;
+38363180;;L1-dcache-load-misses:u;72046205;100.00;;
+case 2 256 257 ro
+Events disabled
+Events enabled
+Events disabled
+19329687;;cycles:u;4497988;100.00;;
+84935368;;instructions:u;4497988;100.00;;
+17050011;;L1-dcache-loads:u;4497988;100.00;;
+2716;;L1-dcache-load-misses:u;4497988;100.00;;
+case 2 256 257 rw
+Events disabled
+Events enabled
+Events disabled
+18524588;;cycles:u;4248646;100.00;;
+118620872;;instructions:u;4248646;100.00;;
+33891205;;L1-dcache-loads:u;4248646;100.00;;
+2365;;L1-dcache-load-misses:u;4248646;100.00;;
+case 3 1024 1 ro
+Events disabled
+Events enabled
+Events disabled
+9421660;;cycles:u;2296971;100.00;;
+42205893;;instructions:u;2296971;100.00;;
+16892561;;L1-dcache-loads:u;2296971;100.00;;
+311;;L1-dcache-load-misses:u;2296971;100.00;;
+case 3 8388608 1 ro
+Events disabled
+Events enabled
+Events disabled
+17780276;;cycles:u;4275488;100.00;;
+41943749;;instructions:u;4275488;100.00;;
+16780658;;L1-dcache-loads:u;4275488;100.00;;
+1049017;;L1-dcache-load-misses:u;4275488;100.00;;
+case 3 256 256 ro
+Events disabled
+Events enabled
+Events disabled
+121171819;;cycles:u;28009628;100.00;;
+84935394;;instructions:u;28009628;100.00;;
+16912508;;L1-dcache-loads:u;28009628;100.00;;
+18379787;;L1-dcache-load-misses:u;28009628;100.00;;
+case 3 256 256 rw
+Events disabled
+Events enabled
+Events disabled
+298646056;;cycles:u;70181850;100.00;;
+118620941;;instructions:u;70181850;100.00;;
+33802144;;L1-dcache-loads:u;70181850;100.00;;
+39272319;;L1-dcache-load-misses:u;70181850;100.00;;
+case 3 256 257 ro
+Events disabled
+Events enabled
+Events disabled
+18920814;;cycles:u;4552291;100.00;;
+84935369;;instructions:u;4552291;100.00;;
+17054453;;L1-dcache-loads:u;4552291;100.00;;
+1871;;L1-dcache-load-misses:u;4552291;100.00;;
+case 3 256 257 rw
+Events disabled
+Events enabled
+Events disabled
+18465820;;cycles:u;4223198;100.00;;
+118620871;;instructions:u;4223198;100.00;;
+33888062;;L1-dcache-loads:u;4223198;100.00;;
+1828;;L1-dcache-load-misses:u;4223198;100.00;;

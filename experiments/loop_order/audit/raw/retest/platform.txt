@@ -1,0 +1,295 @@
+Thu Dec 17 19:10:43 UTC 2026
+Linux <host> 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  16
+On-line CPU(s) list:                     0-15
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 7 7730U with Radeon Graphics
+CPU family:                              25
+Model:                                   80
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+Stepping:                                0
+BogoMIPS:                                3992.40
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm
+Virtualization:                          AMD-V
+Hypervisor vendor:                       Microsoft
+Virtualization type:                     full
+L1d cache:                               256 KiB (8 instances)
+L1i cache:                               256 KiB (8 instances)
+L2 cache:                                4 MiB (8 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-15
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Vulnerable: No microcode
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+processor	: 0
+vendor_id	: AuthenticAMD
+cpu family	: 25
+model		: 80
+model name	: AMD Ryzen 7 7730U with Radeon Graphics
+stepping	: 0
+microcode	: 0xffffffff
+cpu MHz		: 1996.203
+cache size	: 512 KB
+physical id	: 0
+siblings	: 16
+core id		: 0
+cpu cores	: 8
+apicid		: 0
+initial apicid	: 0
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm
+bugs		: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso ibpb_no_ret spectre_v2_user tsa
+bogomips	: 3992.40
+TLB size	: 2560 4K pages
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 48 bits physical, 48 bits virtual
+power management:
+perf version 7.0.14
+2
+/sys/bus/event_source/devices/breakpoint 5
+/sys/bus/event_source/devices/cpu 4
+/sys/bus/event_source/devices/kprobe 8
+/sys/bus/event_source/devices/msr 10
+/sys/bus/event_source/devices/software 1
+/sys/bus/event_source/devices/tracepoint 2
+/sys/bus/event_source/devices/uprobe 9
+/sys/bus/event_source/devices/cpu/caps/max_precise:0
+/sys/bus/event_source/devices/cpu/format/cmask:config:24-31
+/sys/bus/event_source/devices/cpu/format/edge:config:18
+/sys/bus/event_source/devices/cpu/format/event:config:0-7,32-35
+/sys/bus/event_source/devices/cpu/format/inv:config:23
+/sys/bus/event_source/devices/cpu/format/umask:config:8-15
+/sys/bus/event_source/devices/msr/events/tsc:event=0x00
+Cpus_allowed_list:	4
+d0025cf12b242f5835525fa369c14c7161cf881f14016dc545f8673fb2d79e20  build-loop-main/loop_order_benchmark
+09da3b9a64e5300ab6cbb96c273ece03f8f2e8f91457d46bc1b2e243b7fab5ab  build-loop-main/pair
+fe86f140e0b54f0c1fe361300eeac0ded8e6d2696838d4705f8ae2d408eee604  build-loop-main/libmatmul_cpu.a
+  l2_request_g1.all_no_prefetch OR cpu/l2_request_g1.all_no_prefetch/
+        cpu/event=0x60,umask=0xf9/
+
+branch:
+  bp_de_redirect
+       [Decode Redirects. Unit: cpu]
+--
+  l2_cache_req_stat.ic_access_in_l2
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Instruction cache requests in L2. Unit: cpu]
+        cpu/event=0x64,umask=7/
+  l2_cache_req_stat.ic_dc_hit_in_l2
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Instruction cache request hit in L2 and Data cache request
+        hit in L2 (all types). Unit: cpu]
+        cpu/event=0x64,umask=0xf6/
+  l2_cache_req_stat.ic_dc_miss_in_l2
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Instruction cache request miss in L2 and Data cache request
+        miss in L2 (all types). Unit: cpu]
+        cpu/event=0x64,umask=9/
+  l2_cache_req_stat.ic_fill_hit_s
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Instruction cache hit non-modifiable line in L2. Unit: cpu]
+        cpu/event=0x64,umask=2/
+  l2_cache_req_stat.ic_fill_hit_x
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Instruction cache hit modifiable line in L2. Unit: cpu]
+        cpu/event=0x64,umask=4/
+  l2_cache_req_stat.ic_fill_miss
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Instruction cache request miss in L2. Use
+        l2_cache_misses_from_ic_miss instead. Unit: cpu]
+        cpu/event=0x64,umask=1/
+  l2_cache_req_stat.ls_rd_blk_c
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Data cache request miss in L2 (all types). Use
+        l2_cache_misses_from_dc_misses instead. Unit: cpu]
+        cpu/event=0x64,umask=8/
+  l2_cache_req_stat.ls_rd_blk_cs
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Data cache shared read hit in L2. Unit: cpu]
+        cpu/event=0x64,umask=0x80/
+  l2_cache_req_stat.ls_rd_blk_l_hit_s
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Data cache read hit non-modifiable line in L2. Unit: cpu]
+        cpu/event=0x64,umask=0x20/
+  l2_cache_req_stat.ls_rd_blk_l_hit_x
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Data cache read hit in L2. Modifiable. Unit: cpu]
+        cpu/event=0x64,umask=0x40/
+  l2_cache_req_stat.ls_rd_blk_x
+       [Core to L2 cacheable request access status (not including L2
+        Prefetch). Data cache store or state change hit in L2. Unit: cpu]
+        cpu/event=0x64,umask=0x10/
+  l2_fill_pending.l2_fill_busy
+       [Cycles with fill pending from L2. Total cycles spent with one or more
+--
+  l2_request_g1.cacheable_ic_read
+       [All L2 Cache Requests (Breakdown 1 - Common). Instruction cache reads.
+        Unit: cpu]
+        cpu/event=0x60,umask=0x10/
+  l2_request_g1.change_to_x
+       [All L2 Cache Requests (Breakdown 1 - Common). Data cache state change
+        requests. Request change to writable,check L2 for current state. Unit:
+        cpu]
+        cpu/event=0x60,umask=8/
+  l2_request_g1.group2
+       [Miscellaneous events covered in more detail by l2_request_g2
+        (PMCx061). Unit: cpu]
+        cpu/event=0x60,umask=1/
+  l2_request_g1.l2_hw_pf
+       [All L2 Cache Requests (Breakdown 1 - Common). L2 Prefetcher. All
+        prefetches accepted by L2 pipeline,hit or miss. Types of PF and L2
+        hit/miss broken out in a separate perfmon event. Unit: cpu]
+        cpu/event=0x60,umask=2/
+  l2_request_g1.ls_rd_blk_c_s
+       [All L2 Cache Requests (Breakdown 1 - Common). Data cache shared reads.
+        Unit: cpu]
+        cpu/event=0x60,umask=0x20/
+  l2_request_g1.prefetch_l2_cmd
+       [All L2 Cache Requests (Breakdown 1 - Common). PrefetchL2Cmd. Unit: cpu]
+        cpu/event=0x60,umask=4/
+  l2_request_g1.rd_blk_l
+       [All L2 Cache Requests (Breakdown 1 - Common). Data cache reads
+        (including hardware and software prefetch). Unit: cpu]
+        cpu/event=0x60,umask=0x80/
+  l2_request_g1.rd_blk_x
+       [All L2 Cache Requests (Breakdown 1 - Common). Data cache stores. Unit:
+        cpu]
+        cpu/event=0x60,umask=0x40/
+  l2_request_g2.bus_locks_originator
+       [All L2 Cache Requests (Breakdown 2 - Rare). Bus locks. Unit: cpu]
+--
+  dtlb-load-misses
+       [Data TLB read misses. Unit: cpu]
+        cpu/legacy-cache-config=0x10003/
+  dtlb-loads
+       [Data TLB read accesses. Unit: cpu]
+        cpu/legacy-cache-config=3/
+  itlb-load-misses
+       [Instruction TLB read misses. Unit: cpu]
+        cpu/legacy-cache-config=0x10004/
+--
+  l1-dcache-load-misses
+       [Level 1 data cache read misses. Unit: cpu]
+        cpu/legacy-cache-config=0x10000/
+  l1-dcache-loads
+       [Level 1 data cache read accesses. Unit: cpu]
+        cpu/legacy-cache-config=0/
+  l1-dcache-prefetches
+       [Level 1 data cache prefetch accesses. Unit: cpu]
+        cpu/legacy-cache-config=0x200/
+  l1-icache-load-misses
+       [Level 1 instruction cache read misses. Unit: cpu]
+        cpu/legacy-cache-config=0x10001/
+--
+  cache-misses
+       [Cache misses. Usually this indicates Last Level Cache misses; this is
+        intended to be used in conjunction with the
+        PERF_COUNT_HW_CACHE_REFERENCES event to calculate cache miss rates.
+        Unit: cpu]
+        cpu/event=0x64,umask=0x09/
+  cache-references
+       [Cache accesses. Usually this indicates Last Level Cache accesses but
+        this may vary depending on your CPU. This may include prefetches and
+        coherency messages; again this depends on the design of your CPU.
+        Unit: cpu]
+        cpu/event=0x60,umask=0xff/
+--
+  cycles
+       [Total cycles. Be wary of what happens during CPU frequency scaling
+        [This event is an alias of cpu-cycles]. Unit: cpu]
+        cpu/legacy-hardware-config=0/
+  idle-cycles-frontend
+       [Stalled cycles during issue [This event is an alias of
+--
+  instructions
+       [Retired instructions. Be careful,these can be affected by various
+        issues,most notably hardware interrupt counts. Unit: cpu]
+        cpu/event=0xc0/
+  stalled-cycles-frontend
+       [Stalled cycles during issue [This event is an alias of
+--
+  ls_dc_accesses
+       [Number of accesses to the dcache for load/store references. Unit: cpu]
+        cpu/event=0x40/
+  ls_dispatch.ld_dispatch
+       [Dispatch of a single op that performs a memory load. Counts the number
+        of operations dispatched to the LS unit. Unit Masks ADDed. Unit: cpu]
+--
+  ls_l1_d_tlb_miss.all
+       [All L1 DTLB Misses or Reloads. Use l1_dtlb_misses instead. Unit: cpu]
+        cpu/event=0x45,umask=0xff/
+  ls_l1_d_tlb_miss.tlb_reload_1g_l2_hit
+       [L1 DTLB Miss. DTLB reload to a 1G page that hit in the L2 TLB. Unit:
+        cpu]
+        cpu/event=0x45,umask=8/
+  ls_l1_d_tlb_miss.tlb_reload_1g_l2_miss
+       [L1 DTLB Miss. DTLB reload to a 1G page that also missed in the L2 TLB.
+        Unit: cpu]
+        cpu/event=0x45,umask=0x80/
+  ls_l1_d_tlb_miss.tlb_reload_2m_l2_hit
+       [L1 DTLB Miss. DTLB reload to a 2M page that hit in the L2 TLB. Unit:
+        cpu]
+        cpu/event=0x45,umask=4/
+  ls_l1_d_tlb_miss.tlb_reload_2m_l2_miss
+       [L1 DTLB Miss. DTLB reload to a 2M page that also missed in the L2 TLB.
+        Unit: cpu]
+        cpu/event=0x45,umask=0x40/
+  ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit
+       [L1 DTLB Miss. DTLB reload to a 4K page that hit in the L2 TLB. Unit:
+        cpu]
+        cpu/event=0x45,umask=1/
+  ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss
+       [L1 DTLB Miss. DTLB reload to a 4K page that missed the L2 TLB. Unit:
+        cpu]
+        cpu/event=0x45,umask=0x10/
+  ls_l1_d_tlb_miss.tlb_reload_coalesced_page_hit
+       [L1 DTLB Miss. DTLB reload to a coalesced page that hit in the L2 TLB.
+        Unit: cpu]
+        cpu/event=0x45,umask=2/
+  ls_l1_d_tlb_miss.tlb_reload_coalesced_page_miss
+       [L1 DTLB Miss. DTLB reload coalesced page that also missed in the L2
+        TLB. Unit: cpu]
+        cpu/event=0x45,umask=0x20/
+  ls_locks.bus_lock
+       [Retired lock instructions. Comparable to legacy bus lock. Unit: cpu]
+--
+  l2_cache_accesses_from_dc_misses
+       [L2 Cache Accesses from L1 Data Cache Misses (including prefetch).
+        Unit: cpu]
+        cpu/event=0x60,umask=0xe8/
+  l2_cache_accesses_from_ic_misses
+       [L2 Cache Accesses from L1 Instruction Cache Misses (including
+--
+  cycles_frequency
+       [Cycles per CPU second]
+       [cpu\-cycles / (software@cpu\-clock\,name\=cpu\-clock@ if #target_cpu
+        else software@task\-clock\,name\=task\-clock@)]
+  frontend_cycles_idle
+       [Frontend stalls per cycle]
