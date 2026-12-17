@@ -1,0 +1,14 @@
+src/cpu/ijk.cpp:41:31: missed: couldn't vectorize loop
+src/cpu/ijk.cpp:41:31: missed: not vectorized: multiple nested loops.
+src/cpu/ijk.cpp:42:35: missed: couldn't vectorize loop
+src/cpu/ijk.cpp:49:46: missed: not vectorized: not suitable for strided load _17 = *_16;
+src/cpu/ijk.cpp:45:39: optimized: loop vectorized using 16 byte vectors
+src/cpu/ijk.cpp:8:6: note: vectorized 1 loops in function.
+src/cpu/ijk.cpp:38:9: missed: statement clobbers memory: _45 = __cxa_allocate_exception (16);
+src/cpu/ijk.cpp:38:9: missed: not vectorized: statement can throw an exception: std::invalid_argument::invalid_argument (_45, "matmul_cpu_ijk: A and B must not be null when M, N and K are positive");
+src/cpu/ijk.cpp:38:9: missed: statement clobbers memory: __cxa_throw (_45, &_ZTISt16invalid_argument, __dt_comp );
+src/cpu/ijk.cpp:38:9: missed: statement clobbers memory: __cxa_free_exception (_45);
+src/cpu/ijk.cpp:25:9: missed: statement clobbers memory: _50 = __cxa_allocate_exception (16);
+src/cpu/ijk.cpp:25:9: missed: not vectorized: statement can throw an exception: std::invalid_argument::invalid_argument (_50, "matmul_cpu_ijk: C must not be null when M and N are positive");
+src/cpu/ijk.cpp:25:9: missed: statement clobbers memory: __cxa_throw (_50, &_ZTISt16invalid_argument, __dt_comp );
+src/cpu/ijk.cpp:25:9: missed: statement clobbers memory: __cxa_free_exception (_50);

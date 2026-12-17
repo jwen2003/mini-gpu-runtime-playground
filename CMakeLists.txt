@@ -20,6 +20,7 @@ add_library(matmul_cpu
     src/cpu/reference.cpp
     src/cpu/ijk.cpp
     src/cpu/ikj.cpp
+    src/cpu/loop_orders.cpp
     src/cpu/matmul_dispatch.cpp
     src/cpu/blocked_ikj.cpp
     src/cpu/transposed_b.cpp
@@ -128,6 +129,18 @@ if(MINI_GPU_BUILD_FAST_MATH_EXPERIMENT)
 endif()
 
 enable_testing()
+
+add_executable(loop_order_test tests/loop_order_test.cpp)
+add_executable(loop_order_benchmark benchmarks/loop_order_benchmark.cpp)
+foreach(target loop_order_test loop_order_benchmark)
+    target_link_libraries(${target} PRIVATE matmul_cpu)
+    target_include_directories(${target} PRIVATE tests)
+    target_compile_options(${target} PRIVATE -Wall -Wextra -Wpedantic)
+    if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+        target_compile_options(${target} PRIVATE -fno-fast-math -ffp-contract=off)
+    endif()
+endforeach()
+add_test(NAME loop_order_correctness COMMAND loop_order_test)
 
 add_test(
     NAME matmul_correctness

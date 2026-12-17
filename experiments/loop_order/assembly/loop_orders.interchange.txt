@@ -1,0 +1,6 @@
+;; Function mini_gpu::{anonymous}::prepare (_ZN8mini_gpu12_GLOBAL__N_1L7prepareEPKfS2_Pfmmm, funcdef_no=1712, decl_uid=42375, cgraph_uid=369, symbol_order=368)
+;; Function mini_gpu::matmul_cpu_jik (_ZN8mini_gpu14matmul_cpu_jikEPKfS1_Pfmmm, funcdef_no=1713, decl_uid=2834, cgraph_uid=370, symbol_order=369)
+;; Function mini_gpu::matmul_cpu_kij (_ZN8mini_gpu14matmul_cpu_kijEPKfS1_Pfmmm, funcdef_no=1714, decl_uid=2842, cgraph_uid=371, symbol_order=370)
+;; Function mini_gpu::matmul_cpu_jki (_ZN8mini_gpu14matmul_cpu_jkiEPKfS1_Pfmmm, funcdef_no=1715, decl_uid=2850, cgraph_uid=372, symbol_order=371)
+;; Function mini_gpu::matmul_cpu_kji (_ZN8mini_gpu14matmul_cpu_kjiEPKfS1_Pfmmm, funcdef_no=1716, decl_uid=2858, cgraph_uid=373, symbol_order=372)
+.text identical with -fno-loop-interchange: True

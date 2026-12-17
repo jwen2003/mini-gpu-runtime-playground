@@ -1,0 +1,78 @@
+38e7f2b17dce6516b7de734131087ad6df938d62
+## main...origin/main
+ M .gitignore
+ M CMakeLists.txt
+ M include/matmul.hpp
+Linux 6.18.33.2-microsoft-standard-WSL2 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 26.04 LTS"
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+cmake version 4.2.3
+Python 3.14.4
+Cpus_allowed_list:	4
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  16
+On-line CPU(s) list:                     0-15
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 7 7730U with Radeon Graphics
+CPU family:                              25
+Model:                                   80
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+Stepping:                                0
+BogoMIPS:                                3992.40
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm
+Virtualization:                          AMD-V
+Hypervisor vendor:                       Microsoft
+Virtualization type:                     full
+L1d cache:                               256 KiB (8 instances)
+L1i cache:                               256 KiB (8 instances)
+L2 cache:                                4 MiB (8 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-15
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Vulnerable: No microcode
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
+L1d       32K     256K    8 Data            1    64        1             64
+L1i       32K     256K    8 Instruction     1    64        1             64
+L2       512K       4M    8 Unified         2  1024        1             64
+L3        16M      16M   16 Unified         3 16384        1             64
+CMAKE_BUILD_TYPE:STRING=Release
+MINI_GPU_BUILD_DISPATCH_SSE:BOOL=OFF
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a6ea956fa5523fc8ddbc034218c300f50426cfa7168d572b0c6146e6f9fe1cd1\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/reference.cpp.o -c <REPO>/src/cpu/reference.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a6ea956fa5523fc8ddbc034218c300f50426cfa7168d572b0c6146e6f9fe1cd1\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/ijk.cpp.o -c <REPO>/src/cpu/ijk.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a6ea956fa5523fc8ddbc034218c300f50426cfa7168d572b0c6146e6f9fe1cd1\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/ikj.cpp.o -c <REPO>/src/cpu/ikj.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a6ea956fa5523fc8ddbc034218c300f50426cfa7168d572b0c6146e6f9fe1cd1\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/loop_orders.cpp.o -c <REPO>/src/cpu/loop_orders.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a6ea956fa5523fc8ddbc034218c300f50426cfa7168d572b0c6146e6f9fe1cd1\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/blocked_ikj.cpp.o -c <REPO>/src/cpu/blocked_ikj.cpp",
+  "command": "/usr/bin/c++ -I<REPO>/tests -I<REPO>/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/loop_order_test.dir/tests/loop_order_test.cpp.o -c <REPO>/tests/loop_order_test.cpp",
+  "command": "/usr/bin/c++ -I<REPO>/tests -I<REPO>/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/loop_order_benchmark.dir/benchmarks/loop_order_benchmark.cpp.o -c <REPO>/benchmarks/loop_order_benchmark.cpp",
+CMAKE_BUILD_TYPE:STRING=Release
+MINI_GPU_BUILD_DISPATCH_SSE:BOOL=OFF
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a434280a3bcce321a28c4bea48541081ae2be871f12d9466fb0e882069f15c0d\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -fno-tree-loop-vectorize -fno-tree-slp-vectorize -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/reference.cpp.o -c <REPO>/src/cpu/reference.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a434280a3bcce321a28c4bea48541081ae2be871f12d9466fb0e882069f15c0d\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -fno-tree-loop-vectorize -fno-tree-slp-vectorize -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/ijk.cpp.o -c <REPO>/src/cpu/ijk.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a434280a3bcce321a28c4bea48541081ae2be871f12d9466fb0e882069f15c0d\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -fno-tree-loop-vectorize -fno-tree-slp-vectorize -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/ikj.cpp.o -c <REPO>/src/cpu/ikj.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a434280a3bcce321a28c4bea48541081ae2be871f12d9466fb0e882069f15c0d\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -fno-tree-loop-vectorize -fno-tree-slp-vectorize -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/loop_orders.cpp.o -c <REPO>/src/cpu/loop_orders.cpp",
+  "command": "/usr/bin/c++ -DMINI_GPU_MATMUL_BUILD=\\\"GNU-15.2.0-Release-a434280a3bcce321a28c4bea48541081ae2be871f12d9466fb0e882069f15c0d\\\" -DMINI_GPU_MATMUL_PLATFORM=\\\"Linux-x86_64\\\" -I<REPO>/include -fno-tree-loop-vectorize -fno-tree-slp-vectorize -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/matmul_cpu.dir/src/cpu/blocked_ikj.cpp.o -c <REPO>/src/cpu/blocked_ikj.cpp",
+  "command": "/usr/bin/c++ -I<REPO>/tests -I<REPO>/include -fno-tree-loop-vectorize -fno-tree-slp-vectorize -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/loop_order_test.dir/tests/loop_order_test.cpp.o -c <REPO>/tests/loop_order_test.cpp",
+  "command": "/usr/bin/c++ -I<REPO>/tests -I<REPO>/include -fno-tree-loop-vectorize -fno-tree-slp-vectorize -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -fno-fast-math -ffp-contract=off -o CMakeFiles/loop_order_benchmark.dir/benchmarks/loop_order_benchmark.cpp.o -c <REPO>/benchmarks/loop_order_benchmark.cpp",

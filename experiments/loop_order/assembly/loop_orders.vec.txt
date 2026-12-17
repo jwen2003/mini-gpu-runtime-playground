@@ -1,0 +1,41 @@
+src/cpu/loop_orders.cpp:10:6: note: vectorized 0 loops in function.
+src/cpu/loop_orders.cpp:23:60: missed: statement clobbers memory: _18 = __cxa_allocate_exception (16);
+src/cpu/loop_orders.cpp:23:60: missed: not vectorized: statement can throw an exception: std::invalid_argument::invalid_argument (_18, "matmul: missing input");
+src/cpu/loop_orders.cpp:23:60: missed: statement clobbers memory: __cxa_throw (_18, &_ZTISt16invalid_argument, __dt_comp );
+src/cpu/loop_orders.cpp:23:60: missed: statement clobbers memory: __cxa_free_exception (_18);
+src/cpu/loop_orders.cpp:16:61: missed: statement clobbers memory: _23 = __cxa_allocate_exception (16);
+src/cpu/loop_orders.cpp:16:61: missed: not vectorized: statement can throw an exception: std::invalid_argument::invalid_argument (_23, "matmul: missing output");
+src/cpu/loop_orders.cpp:16:61: missed: statement clobbers memory: __cxa_throw (_23, &_ZTISt16invalid_argument, __dt_comp );
+src/cpu/loop_orders.cpp:16:61: missed: statement clobbers memory: __cxa_free_exception (_23);
+src/cpu/loop_orders.cpp:41:31: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:41:31: missed: not vectorized: unsupported control flow in loop.
+src/cpu/loop_orders.cpp:42:35: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:42:35: missed: not vectorized: unsupported control flow in loop.
+src/cpu/loop_orders.cpp:44:39: optimized: loop vectorized using 16 byte vectors
+src/cpu/loop_orders.cpp:30:6: note: vectorized 1 loops in function.
+src/cpu/loop_orders.cpp:38:17: missed: statement clobbers memory: _31 = mini_gpu::{anonymous}::prepare (A_24(D), B_25(D), C_26(D), M_27(D), N_28(D), K_29(D));
+src/cpu/loop_orders.cpp:64:31: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:64:31: missed: not vectorized: multiple nested loops.
+src/cpu/loop_orders.cpp:65:35: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:68:28: missed: not vectorized: complicated access pattern.
+src/cpu/loop_orders.cpp:67:39: optimized: loop vectorized using 16 byte vectors
+src/cpu/loop_orders.cpp:67:39: optimized:  loop versioned for vectorization because of possible aliasing
+src/cpu/loop_orders.cpp:67:39: optimized: loop vectorized using 8 byte vectors
+src/cpu/loop_orders.cpp:52:6: note: vectorized 1 loops in function.
+src/cpu/loop_orders.cpp:60:17: missed: statement clobbers memory: _33 = mini_gpu::{anonymous}::prepare (A_26(D), B_27(D), C_28(D), M_29(D), N_30(D), K_31(D));
+src/cpu/loop_orders.cpp:86:31: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:86:31: missed: not vectorized: multiple nested loops.
+src/cpu/loop_orders.cpp:87:35: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:90:28: missed: not vectorized: not suitable for strided load _10 = *_9;
+src/cpu/loop_orders.cpp:89:39: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:90:28: missed: not vectorized: no vectype for stmt: _10 = *_9;
+src/cpu/loop_orders.cpp:74:6: note: vectorized 0 loops in function.
+src/cpu/loop_orders.cpp:82:17: missed: statement clobbers memory: _33 = mini_gpu::{anonymous}::prepare (A_26(D), B_27(D), C_28(D), M_29(D), N_30(D), K_31(D));
+src/cpu/loop_orders.cpp:108:31: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:108:31: missed: not vectorized: multiple nested loops.
+src/cpu/loop_orders.cpp:109:35: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:112:28: missed: not vectorized: not suitable for strided load _10 = *_9;
+src/cpu/loop_orders.cpp:111:39: missed: couldn't vectorize loop
+src/cpu/loop_orders.cpp:112:28: missed: not vectorized: no vectype for stmt: _10 = *_9;
+src/cpu/loop_orders.cpp:96:6: note: vectorized 0 loops in function.
+src/cpu/loop_orders.cpp:104:17: missed: statement clobbers memory: _33 = mini_gpu::{anonymous}::prepare (A_26(D), B_27(D), C_28(D), M_29(D), N_30(D), K_31(D));

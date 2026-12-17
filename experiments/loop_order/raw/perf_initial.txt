@@ -1,0 +1,299 @@
+/usr/bin/perf
+perf version 7.0.14
+2
+  dtlb-load-misses
+  dtlb-loads
+  l1-dcache-load-misses
+  l1-dcache-loads
+  cache-misses
+  cache-references
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+255 ijk cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+255 ijk cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+255 ijk L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+255 ijk dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+255 jik cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+255 jik cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+255 jik L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+255 jik dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+255 ikj cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+255 ikj cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+255 ikj L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+255 ikj dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+255 kij cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+255 kij cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+255 kij L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+255 kij dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+255 jki cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+255 jki cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+255 jki L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+255 jki dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+255 kji cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+255 kji cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+255 kji L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+255 kji dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+256 ijk cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+256 ijk cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+256 ijk L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+256 ijk dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+256 jik cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+256 jik cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+256 jik L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+256 jik dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+256 ikj cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+256 ikj cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+256 ikj L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+256 ikj dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+256 kij cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+256 kij cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+256 kij L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+256 kij dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+256 jki cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+256 jki cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+256 jki L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+256 jki dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+256 kji cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+256 kji cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+256 kji L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+256 kji dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+257 ijk cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+257 ijk cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+257 ijk L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+257 ijk dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+257 jik cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+257 jik cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+257 jik L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+257 jik dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+257 ikj cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+257 ikj cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+257 ikj L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+257 ikj dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+257 kij cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+257 kij cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+257 kij L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+257 kij dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+257 jki cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+257 jki cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+257 jki L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+257 jki dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;
+257 kji cycles:u,instructions:u
+Events disabled
+<not counted>;;cycles:u;0;100.00;;
+<not counted>;;instructions:u;0;100.00;;
+257 kji cache-references:u,cache-misses:u
+Events disabled
+<not counted>;;cache-references:u;0;100.00;;
+<not counted>;;cache-misses:u;0;100.00;;
+257 kji L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+<not counted>;;L1-dcache-loads:u;0;100.00;;
+<not counted>;;L1-dcache-load-misses:u;0;100.00;;
+257 kji dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+<not counted>;;dTLB-loads:u;0;100.00;;
+<not counted>;;dTLB-load-misses:u;0;100.00;;

@@ -31,6 +31,42 @@ void matmul_cpu_ikj(
     std::size_t K
 );
 
+void matmul_cpu_jik(
+    const float* A,
+    const float* B,
+    float* C,
+    std::size_t M,
+    std::size_t N,
+    std::size_t K
+);
+
+void matmul_cpu_kij(
+    const float* A,
+    const float* B,
+    float* C,
+    std::size_t M,
+    std::size_t N,
+    std::size_t K
+);
+
+void matmul_cpu_jki(
+    const float* A,
+    const float* B,
+    float* C,
+    std::size_t M,
+    std::size_t N,
+    std::size_t K
+);
+
+void matmul_cpu_kji(
+    const float* A,
+    const float* B,
+    float* C,
+    std::size_t M,
+    std::size_t N,
+    std::size_t K
+);
+
 // BM, BN, and BK must be positive. C is overwritten as in matmul_cpu_ikj.
 void matmul_cpu_blocked_ikj(
     const float* A,

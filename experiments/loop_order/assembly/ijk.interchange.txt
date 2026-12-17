@@ -1,0 +1,2 @@
+;; Function mini_gpu::matmul_cpu_ijk (_ZN8mini_gpu14matmul_cpu_ijkEPKfS1_Pfmmm, funcdef_no=1712, decl_uid=2818, cgraph_uid=369, symbol_order=368)
+.text identical with -fno-loop-interchange: True

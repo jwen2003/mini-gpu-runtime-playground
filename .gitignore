@@ -13,3 +13,5 @@ build-*/
 !experiments/systolic_host_overlap/**/*.csv
 !experiments/systolic_dma_runtime/**/*.csv
 !experiments/systolic_dma_threaded/**/*.csv
+!experiments/loop_order/*/*.csv
+!experiments/loop_order/audit/raw/retest/timing.csv

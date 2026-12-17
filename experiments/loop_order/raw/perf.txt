@@ -1,0 +1,591 @@
+/usr/bin/perf
+perf version 7.0.14
+2
+  dtlb-load-misses
+  dtlb-loads
+  l1-dcache-load-misses
+  l1-dcache-loads
+  cache-misses
+  cache-references
+case 256 256 256 ikj 1 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+5458479;;cycles:u;1317692;100.00;;
+34754528;;instructions:u;1317692;100.00;;
+case 256 255 256 ijk 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+374348719;;cycles:u;87994127;100.00;;
+741105094;;instructions:u;87994127;100.00;;
+case 256 255 256 ijk 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+30447325;;cache-references:u;88552729;100.00;;
+15977329;;cache-misses:u;88552729;100.00;;
+case 256 255 256 ijk 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+168747849;;L1-dcache-loads:u;87295359;100.00;;
+11298191;;L1-dcache-load-misses:u;87295359;100.00;;
+case 256 255 256 ijk 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+36464766;;dTLB-loads:u;85946198;100.00;;
+1673;;dTLB-load-misses:u;85946198;100.00;;
+case 256 255 256 jik 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+371658631;;cycles:u;89905213;100.00;;
+742661612;;instructions:u;89905213;100.00;;
+case 256 255 256 jik 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+15327000;;cache-references:u;87253922;100.00;;
+1947084;;cache-misses:u;87253922;100.00;;
+case 256 255 256 jik 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+171301778;;L1-dcache-loads:u;89251043;100.00;;
+10252378;;L1-dcache-load-misses:u;89251043;100.00;;
+case 256 255 256 jik 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+31940237;;dTLB-loads:u;88277365;100.00;;
+3020;;dTLB-load-misses:u;88277365;100.00;;
+case 256 255 256 ikj 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+50563830;;cycles:u;12787395;100.00;;
+289563939;;instructions:u;12787395;100.00;;
+case 256 255 256 ikj 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+14812618;;cache-references:u;11810352;100.00;;
+164467;;cache-misses:u;11810352;100.00;;
+case 256 255 256 ikj 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+124237888;;L1-dcache-loads:u;13639673;100.00;;
+8448317;;L1-dcache-load-misses:u;13639673;100.00;;
+case 256 255 256 ikj 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+111745;;dTLB-loads:u;13933942;100.00;;
+1017;;dTLB-load-misses:u;13933942;100.00;;
+case 256 255 256 kij 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+58054627;;cycles:u;13714628;100.00;;
+290604421;;instructions:u;13714628;100.00;;
+case 256 255 256 kij 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+15023105;;cache-references:u;13845947;100.00;;
+795782;;cache-misses:u;13845947;100.00;;
+case 256 255 256 kij 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+122591242;;L1-dcache-loads:u;14080774;100.00;;
+8962135;;L1-dcache-load-misses:u;14080774;100.00;;
+case 256 255 256 kij 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+274263;;dTLB-loads:u;14271706;100.00;;
+949;;dTLB-load-misses:u;14271706;100.00;;
+case 256 255 256 jki 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+780552171;;cycles:u;183554656;100.00;;
+1208597883;;instructions:u;183554656;100.00;;
+case 256 255 256 jki 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+314676793;;cache-references:u;183887671;100.00;;
+23853331;;cache-misses:u;183887671;100.00;;
+case 256 255 256 jki 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+402697257;;L1-dcache-loads:u;185935169;100.00;;
+162908208;;L1-dcache-load-misses:u;185935169;100.00;;
+case 256 255 256 jki 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+69127517;;dTLB-loads:u;186048842;100.00;;
+5139;;dTLB-load-misses:u;186048842;100.00;;
+case 256 255 256 kji 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+803876477;;cycles:u;188331379;100.00;;
+1208595925;;instructions:u;188331379;100.00;;
+case 256 255 256 kji 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+188310070;;cache-references:u;177431906;100.00;;
+17751575;;cache-misses:u;177431906;100.00;;
+case 256 255 256 kji 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+401889099;;L1-dcache-loads:u;175615515;100.00;;
+168275732;;L1-dcache-load-misses:u;175615515;100.00;;
+case 256 255 256 kji 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+68511409;;dTLB-loads:u;178195816;100.00;;
+133761;;dTLB-load-misses:u;178195816;100.00;;
+case 256 256 256 ijk 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+689119899;;cycles:u;158789051;100.00;;
+744011304;;instructions:u;158789051;100.00;;
+case 256 256 256 ijk 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+361697412;;cache-references:u;159907755;100.00;;
+105365753;;cache-misses:u;159907755;100.00;;
+case 256 256 256 ijk 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+169142604;;L1-dcache-loads:u;164270677;100.00;;
+138817485;;L1-dcache-load-misses:u;164270677;100.00;;
+case 256 256 256 ijk 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+28640552;;dTLB-loads:u;163334060;100.00;;
+2475;;dTLB-load-misses:u;163334060;100.00;;
+case 256 256 256 jik 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+710565005;;cycles:u;165709530;100.00;;
+745574097;;instructions:u;165709530;100.00;;
+case 256 256 256 jik 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+259642758;;cache-references:u;166838820;100.00;;
+92755522;;cache-misses:u;166838820;100.00;;
+case 256 256 256 jik 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+171026854;;L1-dcache-loads:u;164009882;100.00;;
+147126435;;L1-dcache-load-misses:u;164009882;100.00;;
+case 256 256 256 jik 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+30604601;;dTLB-loads:u;166280534;100.00;;
+4735;;dTLB-load-misses:u;166280534;100.00;;
+case 256 256 256 ikj 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+43203424;;cycles:u;10944287;100.00;;
+278029973;;instructions:u;10944287;100.00;;
+case 256 256 256 ikj 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+16029529;;cache-references:u;10158776;100.00;;
+352294;;cache-misses:u;10158776;100.00;;
+case 256 256 256 ikj 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+101827343;;L1-dcache-loads:u;10056063;100.00;;
+8497896;;L1-dcache-load-misses:u;10056063;100.00;;
+case 256 256 256 ikj 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+134870;;dTLB-loads:u;9687161;100.00;;
+230;;dTLB-load-misses:u;9687161;100.00;;
+case 256 256 256 kij 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+48154083;;cycles:u;11513287;100.00;;
+281167647;;instructions:u;11513287;100.00;;
+case 256 256 256 kij 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+15414417;;cache-references:u;14209348;100.00;;
+776641;;cache-misses:u;14209348;100.00;;
+case 256 256 256 kij 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+102356163;;L1-dcache-loads:u;13148843;100.00;;
+9000545;;L1-dcache-load-misses:u;13148843;100.00;;
+case 256 256 256 kij 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+274057;;dTLB-loads:u;13565282;100.00;;
+656;;dTLB-load-misses:u;13565282;100.00;;
+case 256 256 256 jki 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+2509628720;;cycles:u;588190570;100.00;;
+1213337944;;instructions:u;588190570;100.00;;
+case 256 256 256 jki 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+488054791;;cache-references:u;567863367;100.00;;
+51717982;;cache-misses:u;567863367;100.00;;
+case 256 256 256 jki 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+403367666;;L1-dcache-loads:u;585437692;100.00;;
+429636764;;L1-dcache-load-misses:u;585437692;100.00;;
+case 256 256 256 jki 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+68545957;;dTLB-loads:u;571051191;100.00;;
+15863;;dTLB-load-misses:u;571051191;100.00;;
+case 256 256 256 kji 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+2454328087;;cycles:u;575132181;100.00;;
+1213335923;;instructions:u;575132181;100.00;;
+case 256 256 256 kji 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+526393162;;cache-references:u;576060232;100.00;;
+78790638;;cache-misses:u;576060232;100.00;;
+case 256 256 256 kji 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+403365865;;L1-dcache-loads:u;602292061;100.00;;
+424113414;;L1-dcache-load-misses:u;602292061;100.00;;
+case 256 256 256 kji 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+68590611;;dTLB-loads:u;609635554;100.00;;
+12466;;dTLB-load-misses:u;609635554;100.00;;
+case 256 257 256 ijk 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+377119261;;cycles:u;94899825;100.00;;
+746917356;;instructions:u;94899825;100.00;;
+case 256 257 256 ijk 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+31981971;;cache-references:u;93991282;100.00;;
+15472023;;cache-misses:u;93991282;100.00;;
+case 256 257 256 ijk 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+170018366;;L1-dcache-loads:u;96221036;100.00;;
+13442670;;L1-dcache-load-misses:u;96221036;100.00;;
+case 256 257 256 ijk 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+37015370;;dTLB-loads:u;93726580;100.00;;
+1973;;dTLB-load-misses:u;93726580;100.00;;
+case 256 257 256 jik 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+374392707;;cycles:u;92012686;100.00;;
+748486441;;instructions:u;92012686;100.00;;
+case 256 257 256 jik 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+14211761;;cache-references:u;94145566;100.00;;
+1621653;;cache-misses:u;94145566;100.00;;
+case 256 257 256 jik 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+172723024;;L1-dcache-loads:u;94870881;100.00;;
+9805552;;L1-dcache-load-misses:u;94870881;100.00;;
+case 256 257 256 jik 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+33051773;;dTLB-loads:u;92078543;100.00;;
+3646;;dTLB-load-misses:u;92078543;100.00;;
+case 256 257 256 ikj 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+49566416;;cycles:u;12233665;100.00;;
+283273302;;instructions:u;12233665;100.00;;
+case 256 257 256 ikj 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+13313348;;cache-references:u;15287674;100.00;;
+163866;;cache-misses:u;15287674;100.00;;
+case 256 257 256 ikj 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+123833269;;L1-dcache-loads:u;13886185;100.00;;
+8504078;;L1-dcache-load-misses:u;13886185;100.00;;
+case 256 257 256 ikj 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+135341;;dTLB-loads:u;13401281;100.00;;
+660;;dTLB-load-misses:u;13401281;100.00;;
+case 256 257 256 kij 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+60451691;;cycles:u;15616969;100.00;;
+286935267;;instructions:u;15616969;100.00;;
+case 256 257 256 kij 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+15199641;;cache-references:u;15782955;100.00;;
+791375;;cache-misses:u;15782955;100.00;;
+case 256 257 256 kij 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+123251131;;L1-dcache-loads:u;15978433;100.00;;
+9176557;;L1-dcache-load-misses:u;15978433;100.00;;
+case 256 257 256 kij 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+274281;;dTLB-loads:u;15825255;100.00;;
+3064;;dTLB-load-misses:u;15825255;100.00;;
+case 256 257 256 jki 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+793584321;;cycles:u;201507363;100.00;;
+1218077120;;instructions:u;201507363;100.00;;
+case 256 257 256 jki 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+316859361;;cache-references:u;208065288;100.00;;
+24822189;;cache-misses:u;208065288;100.00;;
+case 256 257 256 jki 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+405654048;;L1-dcache-loads:u;206585804;100.00;;
+164626170;;L1-dcache-load-misses:u;206585804;100.00;;
+case 256 257 256 jki 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+70037837;;dTLB-loads:u;205378543;100.00;;
+7488;;dTLB-load-misses:u;205378543;100.00;;
+case 256 257 256 kji 8 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+767466420;;cycles:u;197260600;100.00;;
+1218074976;;instructions:u;197260600;100.00;;
+case 256 257 256 kji 8 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+191567957;;cache-references:u;203653275;100.00;;
+18598537;;cache-misses:u;203653275;100.00;;
+case 256 257 256 kji 8 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+404895948;;L1-dcache-loads:u;205552391;100.00;;
+170406588;;L1-dcache-load-misses:u;205552391;100.00;;
+case 256 257 256 kji 8 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+69485545;;dTLB-loads:u;198239488;100.00;;
+6290;;dTLB-load-misses:u;198239488;100.00;;
+case 1024 1024 1024 ikj 3 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+1133292323;;cycles:u;356455031;100.00;;
+6499825212;;instructions:u;356455031;100.00;;
+case 1024 1024 1024 ikj 3 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+414829141;;cache-references:u;336245330;100.00;;
+4768594;;cache-misses:u;336245330;100.00;;
+case 1024 1024 1024 ikj 3 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+2435650857;;L1-dcache-loads:u;367413055;100.00;;
+205429301;;L1-dcache-load-misses:u;367413055;100.00;;
+case 1024 1024 1024 ikj 3 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+3171568;;dTLB-loads:u;393630108;100.00;;
+126613;;dTLB-load-misses:u;393630108;100.00;;
+case 4 256 4096 ikj 32 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+43852681;;cycles:u;12394912;100.00;;
+277886531;;instructions:u;12394912;100.00;;
+case 4 256 4096 ikj 32 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+17197685;;cache-references:u;12896183;100.00;;
+183090;;cache-misses:u;12896183;100.00;;
+case 4 256 4096 ikj 32 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+101937408;;L1-dcache-loads:u;15240473;100.00;;
+8472458;;L1-dcache-load-misses:u;15240473;100.00;;
+case 4 256 4096 ikj 32 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+132234;;dTLB-loads:u;15388294;100.00;;
+6942;;dTLB-load-misses:u;15388294;100.00;;
+case 4096 256 4 ikj 32 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+58789733;;cycles:u;19107426;100.00;;
+287838281;;instructions:u;19107426;100.00;;
+case 4096 256 4 ikj 32 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+8612338;;cache-references:u;16975267;100.00;;
+335565;;cache-misses:u;16975267;100.00;;
+case 4096 256 4 ikj 32 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+109584703;;L1-dcache-loads:u;18952391;100.00;;
+4302368;;L1-dcache-load-misses:u;18952391;100.00;;
+case 4096 256 4 ikj 32 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+66576;;dTLB-loads:u;16190067;100.00;;
+3443;;dTLB-load-misses:u;16190067;100.00;;
+case 1024 1024 1024 kij 3 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+1226988246;;cycles:u;382388253;100.00;;
+6518687375;;instructions:u;382388253;100.00;;
+case 1024 1024 1024 kij 3 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+433891113;;cache-references:u;370718641;100.00;;
+13949458;;cache-misses:u;370718641;100.00;;
+case 1024 1024 1024 kij 3 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+2441012342;;L1-dcache-loads:u;375750413;100.00;;
+210857995;;L1-dcache-load-misses:u;375750413;100.00;;
+case 1024 1024 1024 kij 3 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+6327777;;dTLB-loads:u;363877892;100.00;;
+4153060;;dTLB-load-misses:u;363877892;100.00;;
+case 4 256 4096 kij 32 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+46555802;;cycles:u;12379502;100.00;;
+283127426;;instructions:u;12379502;100.00;;
+case 4 256 4096 kij 32 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+4475265;;cache-references:u;12220589;100.00;;
+75137;;cache-misses:u;12220589;100.00;;
+case 4 256 4096 kij 32 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+103994943;;L1-dcache-loads:u;13584258;100.00;;
+2245252;;L1-dcache-load-misses:u;13584258;100.00;;
+case 4 256 4096 kij 32 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+33963;;dTLB-loads:u;12881625;100.00;;
+5596;;dTLB-load-misses:u;12881625;100.00;;
+case 4096 256 4 kij 32 cycles:u,instructions:u
+Events disabled
+Events enabled
+Events disabled
+55671384;;cycles:u;14891473;100.00;;
+288365230;;instructions:u;14891473;100.00;;
+case 4096 256 4 kij 32 cache-references:u,cache-misses:u
+Events disabled
+Events enabled
+Events disabled
+21680183;;cache-references:u;16068546;100.00;;
+421041;;cache-misses:u;16068546;100.00;;
+case 4096 256 4 kij 32 L1-dcache-loads:u,L1-dcache-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+106639459;;L1-dcache-loads:u;15456343;100.00;;
+10750248;;L1-dcache-load-misses:u;15456343;100.00;;
+case 4096 256 4 kij 32 dTLB-loads:u,dTLB-load-misses:u
+Events disabled
+Events enabled
+Events disabled
+166724;;dTLB-loads:u;14050655;100.00;;
+1615;;dTLB-load-misses:u;14050655;100.00;;

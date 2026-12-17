@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 510" font-family="sans-serif">
+<rect width="940" height="510" fill="white"/>
+<text x="26" y="36" fill="#172b46" font-size="23" text-anchor="start">02    Fixed M = K = 256   /   varying N</text>
+<text x="26" y="64" fill="#475c78" font-size="15" text-anchor="start">Median GFLOP/s  |  log scale  |  equally spaced test cases</text>
+<path d="M72,445.0 L900,445.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="450.0" fill="#172b46" font-size="14" text-anchor="end">0.25</text>
+<path d="M72,397.85714285714283 L900,397.85714285714283" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="402.85714285714283" fill="#172b46" font-size="14" text-anchor="end">0.5</text>
+<path d="M72,350.7142857142857 L900,350.7142857142857" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="355.7142857142857" fill="#172b46" font-size="14" text-anchor="end">1</text>
+<path d="M72,303.57142857142856 L900,303.57142857142856" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="308.57142857142856" fill="#172b46" font-size="14" text-anchor="end">2</text>
+<path d="M72,256.42857142857144 L900,256.42857142857144" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="261.42857142857144" fill="#172b46" font-size="14" text-anchor="end">4</text>
+<path d="M72,209.28571428571428 L900,209.28571428571428" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="214.28571428571428" fill="#172b46" font-size="14" text-anchor="end">8</text>
+<path d="M72,162.14285714285717 L900,162.14285714285717" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="167.14285714285717" fill="#172b46" font-size="14" text-anchor="end">16</text>
+<path d="M72,115.0 L900,115.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="120.0" fill="#172b46" font-size="14" text-anchor="end">32</text>
+<text x="115.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">255</text>
+<text x="483.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">256</text>
+<text x="851.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">257</text>
+<path d="M85,89 L111,89" stroke="#1161ae" stroke-width="3"/>
+<text x="119" y="94" fill="#1161ae" font-size="16" text-anchor="start">ijk</text>
+<path d="M115.0,281.7829094440675 L483.0,326.30074372484785" stroke="#1161ae" stroke-width="2.5"/>
+<path d="M483.0,326.30074372484785 L851.0,281.8866348842564" stroke="#1161ae" stroke-width="2.5"/>
+<circle cx="115.0" cy="281.7829094440675" r="4" fill="#1161ae"/>
+<circle cx="483.0" cy="326.30074372484785" r="4" fill="#1161ae"/>
+<circle cx="851.0" cy="281.8866348842564" r="4" fill="#1161ae"/>
+<path d="M215,89 L241,89" stroke="#be4b00" stroke-width="3"/>
+<text x="249" y="94" fill="#be4b00" font-size="16" text-anchor="start">jik</text>
+<path d="M115.0,281.57171154624837 L483.0,327.2205803413909" stroke="#be4b00" stroke-width="2.5"/>
+<path d="M483.0,327.2205803413909 L851.0,282.9359648596702" stroke="#be4b00" stroke-width="2.5"/>
+<circle cx="115.0" cy="281.57171154624837" r="4" fill="#be4b00"/>
+<circle cx="483.0" cy="327.2205803413909" r="4" fill="#be4b00"/>
+<circle cx="851.0" cy="282.9359648596702" r="4" fill="#be4b00"/>
+<path d="M345,89 L371,89" stroke="#007b64" stroke-width="3"/>
+<text x="379" y="94" fill="#007b64" font-size="16" text-anchor="start">ikj</text>
+<path d="M115.0,142.13321992149093 L483.0,136.99250478002824" stroke="#007b64" stroke-width="2.5"/>
+<path d="M483.0,136.99250478002824 L851.0,143.7906051183494" stroke="#007b64" stroke-width="2.5"/>
+<circle cx="115.0" cy="142.13321992149093" r="4" fill="#007b64"/>
+<circle cx="483.0" cy="136.99250478002824" r="4" fill="#007b64"/>
+<circle cx="851.0" cy="143.7906051183494" r="4" fill="#007b64"/>
+<path d="M475,89 L501,89" stroke="#833db0" stroke-width="3"/>
+<text x="509" y="94" fill="#833db0" font-size="16" text-anchor="start">kij</text>
+<path d="M115.0,154.9934911750351 L483.0,144.42275109384036" stroke="#833db0" stroke-width="2.5"/>
+<path d="M483.0,144.42275109384036 L851.0,155.9617494228758" stroke="#833db0" stroke-width="2.5"/>
+<circle cx="115.0" cy="154.9934911750351" r="4" fill="#833db0"/>
+<circle cx="483.0" cy="144.42275109384036" r="4" fill="#833db0"/>
+<circle cx="851.0" cy="155.9617494228758" r="4" fill="#833db0"/>
+<path d="M605,89 L631,89" stroke="#ce304d" stroke-width="3"/>
+<text x="639" y="94" fill="#ce304d" font-size="16" text-anchor="start">jki</text>
+<path d="M115.0,333.65887089748276 L483.0,409.64575757929225" stroke="#ce304d" stroke-width="2.5"/>
+<path d="M483.0,409.64575757929225 L851.0,333.15772507901545" stroke="#ce304d" stroke-width="2.5"/>
+<circle cx="115.0" cy="333.65887089748276" r="4" fill="#ce304d"/>
+<circle cx="483.0" cy="409.64575757929225" r="4" fill="#ce304d"/>
+<circle cx="851.0" cy="333.15772507901545" r="4" fill="#ce304d"/>
+<path d="M735,89 L761,89" stroke="#746117" stroke-width="3"/>
+<text x="769" y="94" fill="#746117" font-size="16" text-anchor="start">kji</text>
+<path d="M115.0,330.63605785916286 L483.0,407.05621080383696" stroke="#746117" stroke-width="2.5"/>
+<path d="M483.0,407.05621080383696 L851.0,330.27693664239337" stroke="#746117" stroke-width="2.5"/>
+<circle cx="115.0" cy="330.63605785916286" r="4" fill="#746117"/>
+<circle cx="483.0" cy="407.05621080383696" r="4" fill="#746117"/>
+<circle cx="851.0" cy="330.27693664239337" r="4" fill="#746117"/>
+</svg>

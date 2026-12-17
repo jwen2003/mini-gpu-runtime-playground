@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 510" font-family="sans-serif">
+<rect width="940" height="510" fill="white"/>
+<text x="26" y="36" fill="#172b46" font-size="23" text-anchor="start">04    Constant work   /   M (log scale), N = 256, K = 16384 / M</text>
+<text x="26" y="64" fill="#475c78" font-size="15" text-anchor="start">Paired ikj time / kij time   |   median and P10 to P90   |   above 1 favors kij</text>
+<path d="M72,440.0 L900,440.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="445.0" fill="#172b46" font-size="14" text-anchor="end">0.6</text>
+<path d="M72,374.59999999999997 L900,374.59999999999997" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="379.59999999999997" fill="#172b46" font-size="14" text-anchor="end">0.76</text>
+<path d="M72,309.19999999999993 L900,309.19999999999993" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="314.19999999999993" fill="#172b46" font-size="14" text-anchor="end">0.92</text>
+<path d="M72,243.79999999999993 L900,243.79999999999993" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="248.79999999999993" fill="#172b46" font-size="14" text-anchor="end">1.08</text>
+<path d="M72,178.39999999999998 L900,178.39999999999998" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="183.39999999999998" fill="#172b46" font-size="14" text-anchor="end">1.24</text>
+<path d="M72,113.0 L900,113.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="118.0" fill="#172b46" font-size="14" text-anchor="end">1.4</text>
+<text x="85.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">1</text>
+<text x="217.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">4</text>
+<text x="349.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">16</text>
+<text x="415.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">32</text>
+<text x="481.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">64</text>
+<text x="547.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">128</text>
+<text x="613.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">256</text>
+<text x="745.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">1024</text>
+<text x="877.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">4096</text>
+<path d="M72,276.5 L900,276.5" stroke="#172b46" stroke-width="1.7"/>
+<path d="M85.0,357.0578319748323 L85.0,191.1630262150125" stroke="#53aa99" stroke-width="4"/>
+<path d="M79.0,357.0578319748323 L91.0,357.0578319748323" stroke="#53aa99" stroke-width="2"/>
+<path d="M79.0,191.1630262150125 L91.0,191.1630262150125" stroke="#53aa99" stroke-width="2"/>
+<path d="M217.0,321.1654173078081 L217.0,246.79290346013426" stroke="#53aa99" stroke-width="4"/>
+<path d="M211.0,321.1654173078081 L223.0,321.1654173078081" stroke="#53aa99" stroke-width="2"/>
+<path d="M211.0,246.79290346013426 L223.0,246.79290346013426" stroke="#53aa99" stroke-width="2"/>
+<path d="M349.0,315.8832904511966 L349.0,236.4178154192258" stroke="#53aa99" stroke-width="4"/>
+<path d="M343.0,315.8832904511966 L355.0,315.8832904511966" stroke="#53aa99" stroke-width="2"/>
+<path d="M343.0,236.4178154192258 L355.0,236.4178154192258" stroke="#53aa99" stroke-width="2"/>
+<path d="M415.0,319.8805327391819 L415.0,217.33785603509313" stroke="#53aa99" stroke-width="4"/>
+<path d="M409.0,319.8805327391819 L421.0,319.8805327391819" stroke="#53aa99" stroke-width="2"/>
+<path d="M409.0,217.33785603509313 L421.0,217.33785603509313" stroke="#53aa99" stroke-width="2"/>
+<path d="M481.0,315.97345977226263 L481.0,177.60596498316409" stroke="#53aa99" stroke-width="4"/>
+<path d="M475.0,315.97345977226263 L487.0,315.97345977226263" stroke="#53aa99" stroke-width="2"/>
+<path d="M475.0,177.60596498316409 L487.0,177.60596498316409" stroke="#53aa99" stroke-width="2"/>
+<path d="M547.0,392.5861229732784 L547.0,209.0937428021712" stroke="#53aa99" stroke-width="4"/>
+<path d="M541.0,392.5861229732784 L553.0,392.5861229732784" stroke="#53aa99" stroke-width="2"/>
+<path d="M541.0,209.0937428021712 L553.0,209.0937428021712" stroke="#53aa99" stroke-width="2"/>
+<path d="M613.0,354.92864948483344 L613.0,268.95199874331524" stroke="#53aa99" stroke-width="4"/>
+<path d="M607.0,354.92864948483344 L619.0,354.92864948483344" stroke="#53aa99" stroke-width="2"/>
+<path d="M607.0,268.95199874331524 L619.0,268.95199874331524" stroke="#53aa99" stroke-width="2"/>
+<path d="M745.0,353.78253716991827 L745.0,219.10700097177806" stroke="#53aa99" stroke-width="4"/>
+<path d="M739.0,353.78253716991827 L751.0,353.78253716991827" stroke="#53aa99" stroke-width="2"/>
+<path d="M739.0,219.10700097177806 L751.0,219.10700097177806" stroke="#53aa99" stroke-width="2"/>
+<path d="M877.0,325.9945095975545 L877.0,226.43404236862347" stroke="#53aa99" stroke-width="4"/>
+<path d="M871.0,325.9945095975545 L883.0,325.9945095975545" stroke="#53aa99" stroke-width="2"/>
+<path d="M871.0,226.43404236862347 L883.0,226.43404236862347" stroke="#53aa99" stroke-width="2"/>
+<path d="M85.0,266.07962440478593 L217.0,289.0821038648983" stroke="#007b64" stroke-width="2.5"/>
+<path d="M217.0,289.0821038648983 L349.0,274.732784115737" stroke="#007b64" stroke-width="2.5"/>
+<path d="M349.0,274.732784115737 L415.0,270.0175356757311" stroke="#007b64" stroke-width="2.5"/>
+<path d="M415.0,270.0175356757311 L481.0,289.6128035267417" stroke="#007b64" stroke-width="2.5"/>
+<path d="M481.0,289.6128035267417 L547.0,294.46318787894063" stroke="#007b64" stroke-width="2.5"/>
+<path d="M547.0,294.46318787894063 L613.0,304.5994078026724" stroke="#007b64" stroke-width="2.5"/>
+<path d="M613.0,304.5994078026724 L745.0,311.6759843555918" stroke="#007b64" stroke-width="2.5"/>
+<path d="M745.0,311.6759843555918 L877.0,273.45067588846007" stroke="#007b64" stroke-width="2.5"/>
+<circle cx="85.0" cy="266.07962440478593" r="4" fill="#007b64"/>
+<circle cx="217.0" cy="289.0821038648983" r="4" fill="#007b64"/>
+<circle cx="349.0" cy="274.732784115737" r="4" fill="#007b64"/>
+<circle cx="415.0" cy="270.0175356757311" r="4" fill="#007b64"/>
+<circle cx="481.0" cy="289.6128035267417" r="4" fill="#007b64"/>
+<circle cx="547.0" cy="294.46318787894063" r="4" fill="#007b64"/>
+<circle cx="613.0" cy="304.5994078026724" r="4" fill="#007b64"/>
+<circle cx="745.0" cy="311.6759843555918" r="4" fill="#007b64"/>
+<circle cx="877.0" cy="273.45067588846007" r="4" fill="#007b64"/>
+</svg>

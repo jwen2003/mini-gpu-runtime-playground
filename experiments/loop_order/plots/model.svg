@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 510" font-family="sans-serif">
+<rect width="940" height="510" fill="white"/>
+<text x="26" y="36" fill="#172b46" font-size="23" text-anchor="start">03    Reuse model   /   predicted winner below each case</text>
+<text x="26" y="64" fill="#475c78" font-size="15" text-anchor="start">Median GFLOP/s  |  linear scale  |  equally spaced test cases</text>
+<path d="M72,445.0 L900,445.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="450.0" fill="#172b46" font-size="14" text-anchor="end">0</text>
+<path d="M72,365.0 L900,365.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="370.0" fill="#172b46" font-size="14" text-anchor="end">5</text>
+<path d="M72,285.0 L900,285.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="290.0" fill="#172b46" font-size="14" text-anchor="end">10</text>
+<path d="M72,205.0 L900,205.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="210.0" fill="#172b46" font-size="14" text-anchor="end">15</text>
+<path d="M72,125.0 L900,125.0" stroke="#dfe5ef" stroke-width="1"/>
+<text x="61" y="130.0" fill="#172b46" font-size="14" text-anchor="end">20</text>
+<text x="115.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">A   predict ikj</text>
+<text x="483.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">B   predict kij</text>
+<text x="851.0" y="479" fill="#172b46" font-size="15" text-anchor="middle">C   predict ikj</text>
+<path d="M85,89 L111,89" stroke="#007b64" stroke-width="3"/>
+<text x="119" y="94" fill="#007b64" font-size="16" text-anchor="start">ikj</text>
+<path d="M88.5,182.0542866004825 L88.5,445" stroke="#007b64" stroke-width="42"/>
+<text x="88.5" y="174.0542866004825" fill="#007b64" font-size="14" text-anchor="middle">16.43</text>
+<path d="M456.5,135.40550368777065 L456.5,445" stroke="#007b64" stroke-width="42"/>
+<text x="456.5" y="127.40550368777065" fill="#007b64" font-size="14" text-anchor="middle">19.35</text>
+<path d="M824.5,198.34107394563563 L824.5,445" stroke="#007b64" stroke-width="42"/>
+<text x="824.5" y="190.34107394563563" fill="#007b64" font-size="14" text-anchor="middle">15.42</text>
+<path d="M215,89 L241,89" stroke="#833db0" stroke-width="3"/>
+<text x="249" y="94" fill="#833db0" font-size="16" text-anchor="start">kij</text>
+<path d="M141.5,193.2513640469203 L141.5,445" stroke="#833db0" stroke-width="42"/>
+<text x="141.5" y="185.2513640469203" fill="#833db0" font-size="14" text-anchor="middle">15.73</text>
+<path d="M509.5,138.61334865825165 L509.5,445" stroke="#833db0" stroke-width="42"/>
+<text x="509.5" y="130.61334865825165" fill="#833db0" font-size="14" text-anchor="middle">19.15</text>
+<path d="M877.5,185.70094616198253 L877.5,445" stroke="#833db0" stroke-width="42"/>
+<text x="877.5" y="177.70094616198253" fill="#833db0" font-size="14" text-anchor="middle">16.21</text>
+</svg>
